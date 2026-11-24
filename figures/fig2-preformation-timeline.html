@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Figure 2: Pre-Formation Signal Timeline</title>
+<style>
+  body { margin: 0; background: #0a0e1a; font-family: 'Segoe UI', system-ui, sans-serif; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+  .figure-container { width: 900px; background: #111827; border-radius: 12px; padding: 32px; box-shadow: 0 20px 60px rgba(0,0,0,0.5); }
+  .figure-title { color: #f3f4f6; font-size: 18px; font-weight: 600; margin-bottom: 8px; }
+  .figure-subtitle { color: #9ca3af; font-size: 13px; margin-bottom: 24px; }
+  .timeline { position: relative; height: 300px; margin: 30px 0; padding: 0 40px; }
+  .timeline-axis { position: absolute; bottom: 40px; left: 40px; right: 40px; height: 2px; background: #374151; }
+  .timeline-tick { position: absolute; bottom: 30px; width: 2px; height: 12px; background: #6b7280; }
+  .timeline-label { position: absolute; bottom: 10px; font-size: 11px; color: #9ca3af; transform: translateX(-50%); }
+  .event { position: absolute; width: 180px; padding: 10px; border-radius: 8px; font-size: 11px; color: white; }
+  .event-pe { background: linear-gradient(135deg, #f59e0b, #d97706); top: 20px; }
+  .event-hire { background: linear-gradient(135deg, #8b5cf6, #6d28d9); top: 90px; }
+  .event-sos { background: linear-gradient(135deg, #3b82f6, #1d4ed8); top: 160px; }
+  .event-nppes { background: linear-gradient(135deg, #06b6d4, #0891b2); top: 230px; }
+  .event-time { font-weight: 700; font-size: 10px; margin-bottom: 4px; opacity: 0.9; }
+  .event-desc { line-height: 1.4; }
+  .t0-marker { position: absolute; bottom: 20px; left: 50%; transform: translateX(-50%); width: 3px; height: 60px; background: #ef4444; border-radius: 2px; }
+  .t0-label { position: absolute; bottom: 85px; left: 50%; transform: translateX(-50%); color: #ef4444; font-weight: 700; font-size: 12px; }
+  .window-label { position: absolute; bottom: 55px; left: 15%; right: 50%; text-align: center; color: #10b981; font-size: 11px; font-weight: 600; border-top: 1px dashed #10b981; padding-top: 4px; }
+  .legend { margin-top: 20px; padding: 16px; background: #1f2937; border-radius: 8px; }
+  .legend-title { color: #f3f4f6; font-size: 13px; font-weight: 600; margin-bottom: 10px; }
+  .legend-item { display: flex; align-items: center; margin: 6px 0; font-size: 12px; color: #d1d5db; }
+  .legend-color { width: 16px; height: 16px; border-radius: 4px; margin-right: 10px; }
+  .figure-caption { margin-top: 16px; padding-top: 16px; border-top: 1px solid #374151; color: #9ca3af; font-size: 12px; line-height: 1.6; }
+  .figure-caption strong { color: #d1d5db; }
+</style>
+</head>
+<body>
+<div class="figure-container">
+  <div class="figure-title">Figure 2: Pre-Formation Signal Timeline</div>
+  <div class="figure-subtitle">Retrospective reconstruction of agilon health formation signals (2015-2016). T-0 = public announcement of MSO formation. Signals appear 12-18 months before public awareness.</div>
+  
+  <div class="timeline">
+    <div class="timeline-axis"></div>
+    
+    <div class="timeline-tick" style="left: 10%;"></div>
+    <div class="timeline-label" style="left: 10%;">T-18mo</div>
+    
+    <div class="timeline-tick" style="left: 30%;"></div>
+    <div class="timeline-label" style="left: 30%;">T-12mo</div>
+    
+    <div class="timeline-tick" style="left: 50%;"></div>
+    <div class="timeline-label" style="left: 50%;">T-6mo</div>
+    
+    <div class="timeline-tick" style="left: 70%;"></div>
+    <div class="timeline-label" style="left: 70%;">T-3mo</div>
+    
+    <div class="timeline-tick" style="left: 90%;"></div>
+    <div class="timeline-label" style="left: 90%;">T-0</div>
+    
+    <div class="event event-pe" style="left: 8%;">
+      <div class="event-time">T-18 months</div>
+      <div class="event-desc">CD&R operating partner hire (healthcare vertical)</div>
+    </div>
+    
+    <div class="event event-hire" style="left: 25%;">
+      <div class="event-time">T-14 months</div>
+      <div class="event-desc">Platform strategy consultant engagement</div>
+    </div>
+    
+    <div class="event event-sos" style="left: 45%;">
+      <div class="event-time">T-8 months</div>
+      <div class="event-desc">Delaware LLC formation (agilon health, Inc.)</div>
+    </div>
+    
+    <div class="event event-nppes" style="left: 65%;">
+      <div class="event-time">T-4 months</div>
+      <div class="event-desc">NPPES group enrollment spike (50+ providers)</div>
+    </div>
+    
+    <div class="t0-marker"></div>
+    <div class="t0-label">T-0: Public Announcement</div>
+    
+    <div class="window-label">Detection Window (12-18 months)</div>
+  </div>
+  
+  <div class="legend">
+    <div class="legend-title">Signal Types</div>
+    <div class="legend-item"><div class="legend-color" style="background: #f59e0b;"></div>PE Activity — Form D filings, operating partner hires</div>
+    <div class="legend-item"><div class="legend-color" style="background: #8b5cf6;"></div>Strategic Hiring — Platform consultants, RCM leadership</div>
+    <div class="legend-item"><div class="legend-color" style="background: #3b82f6;"></div>Entity Formation — SOS filings, Delaware LLCs</div>
+    <div class="legend-item"><div class="legend-color" style="background: #06b6d4;"></div>Provider Aggregation — NPPES group enrollments</div>
+  </div>
+  
+  <div class="figure-caption">
+    <strong>Figure 2.</strong> Pre-formation signal timeline for agilon health (2015-2016), reconstructed retrospectively from public filings and press releases. <strong>X-axis:</strong> Time relative to public announcement (T-0). <strong>Y-axis:</strong> Signal categories (PE activity, strategic hiring, entity formation, provider aggregation). <strong>Critical caveat:</strong> This timeline is built on hindsight, not prospective detection. The 12-18 month lead time represents a hypothesis supported by case reconstruction, not a validated predictive interval. See Section 4.3 (Known Gaps) for limitations on pre-formation claims.
+  </div>
+</div>
+</body>
+</html>

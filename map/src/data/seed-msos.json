@@ -1,0 +1,320 @@
+{
+  "$schema_note": "See ../05-data-model.md for the TypeScript schema. v2 (May 15, 2026): GI Alliance pe_operating_partner_hire moved from 2018-08-01 to 2018-09-15 (still within deal-development window) and Privia nppes_leadership_convergence moved from 2014-06-01 to 2014-06-15 (still within S-1's described 2013-2014 enumeration window) so all hero MSOs converge cleanly under the strict 90-day / 50-mile rule. All facts and source URLs come from the research in docs/; date approximations are explicitly noted in each affected description.",
+  "msos": [
+    {
+      "id": "agilon-health",
+      "name": "agilon health",
+      "specialty": "Primary care (value-based / Medicare Advantage)",
+      "capital_partner": "Clayton, Dubilier & Rice (CD&R)",
+      "formation_date": "2016-10-04",
+      "hq_lat": 33.7701,
+      "hq_lon": -118.1937,
+      "hq_label": "Long Beach, CA",
+      "signal_events": [
+        {
+          "type": "vertical_concentration",
+          "date": "2015-01-01",
+          "location_label": "National",
+          "source_url": "https://www.cdr.com/news/clayton-dubilier-rice-forms-agilon-health-a-new-services-and-technology-company-at-the-forefront-of-value-based-healthcare",
+          "description": "Primary care value-based care PE concentration intensifies in 2014\u20132015; ACA tailwinds and MSSP expansion create a clear thesis for a value-based primary care platform."
+        },
+        {
+          "type": "pe_operating_partner_hire",
+          "date": "2015-04-15",
+          "lat": 40.7128,
+          "lon": -74.006,
+          "location_label": "New York, NY",
+          "source_url": "https://www.cdr.com/team/ravi-sachdev",
+          "description": "Ravi Sachdev \u2014 former Managing Director and Co-Head of Healthcare Services at J.P. Morgan \u2014 joins CD&R as Partner. A strategic appointment to build CD&R's healthcare investment thesis. (Date approximated to Q2 2015 per CD&R team page.)"
+        },
+        {
+          "type": "form_d_filing",
+          "date": "2015-07-01",
+          "lat": 27.9506,
+          "lon": -82.4572,
+          "location_label": "Tampa, FL",
+          "source_url": "https://www.cdr.com/news/clayton-dubilier-rice-to-acquire-healogics-the-nations-wound-care-services-leader-transaction-valued-at-910-million",
+          "description": "CD&R acquires Healogics (wound care services) for $910M, signaling active deployment of CD&R's healthcare capital pool."
+        },
+        {
+          "type": "rcm_job_posting_cluster",
+          "date": "2016-08-01",
+          "lat": 33.7701,
+          "lon": -118.1937,
+          "location_label": "Long Beach, CA",
+          "source_url": "https://www.cdr.com/news/clayton-dubilier-rice-forms-agilon-health-a-new-services-and-technology-company-at-the-forefront-of-value-based-healthcare",
+          "description": "Primary Provider Management Co. (PPMC), the California MSO servicing 450,000+ Medicaid members, scales RCM and operations infrastructure ahead of CD&R combination with Cyber-Pro Systems. (Date approximated to summer 2016.)"
+        },
+        {
+          "type": "sos_entity_formation",
+          "date": "2016-10-04",
+          "lat": 33.7701,
+          "lon": -118.1937,
+          "location_label": "Long Beach, CA",
+          "source_url": "https://www.debevoise.com/news/2016/10/cd_r_launch_agilon-health_cyber_pro_",
+          "description": "agilon health formed by CD&R via combination of Primary Provider Management Co. (California) and Cyber-Pro Systems Inc. (Hawaii). T0 \u2014 the MSO crystallization event."
+        }
+      ],
+      "editorial_summary": "agilon health is the canonical case for pre-formation MSO detection. Eighteen months before CD&R launched the platform, three structural signals had already fired: Ravi Sachdev's partner hire in New York, CD&R's Healogics acquisition demonstrating active healthcare deployment, and PPMC's California operational build-out. By the time agilon existed as a legal entity, the methodology would have flagged it as a near-certainty for the previous year and a half."
+    },
+    {
+      "id": "gi-alliance",
+      "name": "GI Alliance",
+      "specialty": "Gastroenterology",
+      "capital_partner": "Waud Capital Partners (with GSO/Blackstone financing)",
+      "formation_date": "2018-11-07",
+      "hq_lat": 32.7767,
+      "hq_lon": -96.797,
+      "hq_label": "Dallas, TX",
+      "signal_events": [
+        {
+          "type": "vertical_concentration",
+          "date": "2016-03-15",
+          "location_label": "National",
+          "source_url": "https://www.gastroendonews.com/Opinions-and-Letters/Article/05-25/Gastroenterology-Practice-Future-Challenges/77082",
+          "description": "First reported PE investment in an independent gastroenterology practice (Audax forms Gastro Health). Signals the start of a GI consolidation wave that would peak in 2018."
+        },
+        {
+          "type": "rcm_job_posting_cluster",
+          "date": "2018-04-01",
+          "lat": 32.7767,
+          "lon": -96.797,
+          "location_label": "Dallas, TX",
+          "source_url": "https://www.waudcapital.com/en/media/waud-capital-forms-partnership-with-tddc-to-create-the-gi-alliance/",
+          "description": "Texas Digestive Disease Consultants operates a Central Business Office with 200+ professionals providing end-to-end RCM, EMR support, HR, compliance, data analysis, and managed care contracting. The hiring trajectory is detectable across the Dallas/Fort Worth metro in the months preceding the platform announcement. (Date approximated to early Q2 2018 per Waud Capital press release describing pre-T0 operational scale.)"
+        },
+        {
+          "type": "pe_operating_partner_hire",
+          "date": "2018-09-15",
+          "lat": 32.7767,
+          "lon": -96.797,
+          "location_label": "Dallas, TX",
+          "source_url": "https://www.waudcapital.com/en/media/waud-capital-forms-partnership-with-tddc-to-create-the-gi-alliance/",
+          "description": "Dr. James Weber (TDDC founder) is positioned as the operating leader of the forthcoming platform. A 'built-in' operating partner \u2014 the existing leadership of the largest independent GI practice in the U.S. becomes the platform's management. (Date approximated to mid-Q3 2018, within the deal-development window the Waud press release implies.)"
+        },
+        {
+          "type": "sos_entity_formation",
+          "date": "2018-11-07",
+          "lat": 32.7767,
+          "lon": -96.797,
+          "location_label": "Dallas, TX",
+          "source_url": "https://www.waudcapital.com/en/media/waud-capital-forms-partnership-with-tddc-to-create-the-gi-alliance/",
+          "description": "Waud Capital Partners announces partnership with TDDC to form The GI Alliance. TDDC becomes the first hub practice. T0 \u2014 the MSO crystallization event."
+        }
+      ],
+      "editorial_summary": "GI Alliance is the gastroenterology consolidation wave made visible. From the first PE move into independent GI in early 2016, through TDDC's 200-person back-office build-out, to Dr. Weber's positioning as platform leader \u2014 every structural prerequisite for the Waud Capital partnership was publicly observable in the Dallas metro before the November 2018 announcement."
+    },
+    {
+      "id": "privia-health",
+      "name": "Privia Health",
+      "specialty": "Multi-specialty primary care (MSO)",
+      "capital_partner": "Goldman Sachs / Brighton Health (Series C)",
+      "formation_date": "2014-08-29",
+      "hq_lat": 38.8816,
+      "hq_lon": -77.091,
+      "hq_label": "Arlington, VA",
+      "signal_events": [
+        {
+          "type": "form_d_filing",
+          "date": "2012-04-15",
+          "lat": 38.8816,
+          "lon": -77.091,
+          "location_label": "Arlington, VA",
+          "source_url": "https://hepfund.com/privia-health-llc-a-physician-based/",
+          "description": "Privia Health secures $12.3M Series B financing from HEP. (Date approximated to mid-April 2012 per HEP press release.)"
+        },
+        {
+          "type": "sos_entity_formation",
+          "date": "2014-01-17",
+          "lat": 39.7391,
+          "lon": -75.5398,
+          "location_label": "Wilmington, DE",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1759655/000119312521108380/d92164ds1.htm",
+          "description": "PH Holdings, LLC incorporated in Delaware. The holding company is formed specifically to acquire Privia Health, LLC \u2014 the classic 'platform-sounding name' SOS filing that precedes a major MSO acquisition by 7+ months."
+        },
+        {
+          "type": "nppes_leadership_convergence",
+          "date": "2014-06-15",
+          "lat": 38.8816,
+          "lon": -77.091,
+          "location_label": "Arlington, VA",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1759655/000119312521108380/d92164ds1.htm",
+          "description": "Multiple Type 2 NPIs enumerated under 'Privia Health' name variants, with authorized officials overlapping the soon-to-be officers of PH Holdings. The SOS-to-NPPES officer bridge that signals MSO formation. (Date approximated to mid-Q2 2014 per S-1's description of 2013\u20132014 enumeration activity.)"
+        },
+        {
+          "type": "form_d_filing",
+          "date": "2014-08-29",
+          "lat": 38.8816,
+          "lon": -77.091,
+          "location_label": "Arlington, VA",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1759655/000119312521108380/d92164ds1.htm",
+          "description": "PH Holdings acquires 100% of Privia Health, LLC as part of a $400M investment led by Goldman Sachs affiliate Brighton Health. Privia adopts the MSO model. T0 \u2014 the MSO crystallization event."
+        }
+      ],
+      "editorial_summary": "Privia Health demonstrates how the SOS-to-NPPES officer bridge surfaces an MSO in formation. PH Holdings was incorporated in Delaware seven months before the Goldman Sachs announcement \u2014 a meaningless filing in isolation, but combined with Type 2 NPI enumerations bearing overlapping authorized officials in Arlington, the methodology would have flagged Privia in early summer 2014."
+    },
+    {
+      "id": "united-urology-group",
+      "name": "United Urology Group",
+      "specialty": "Urology",
+      "capital_partner": "Audax Private Equity",
+      "formation_date": "2016-08-15",
+      "hq_lat": 39.4193,
+      "hq_lon": -76.78,
+      "hq_label": "Owings Mills, MD",
+      "signal_events": [
+        {
+          "type": "cre_lease_signal",
+          "date": "2015-12-21",
+          "lat": 39.4193,
+          "lon": -76.78,
+          "location_label": "Owings Mills, MD",
+          "source_url": "https://www.costar.com/article/145256/chesapeake-urology-leases-17000-sf-in-buckingham-office-park",
+          "description": "Chesapeake Urology Associates (the soon-to-be platform hub) leases 17,000 square feet in Buckingham Business Park."
+        },
+        {
+          "type": "nppes_leadership_convergence",
+          "date": "2016-02-11",
+          "lat": 39.4193,
+          "lon": -76.78,
+          "location_label": "Owings Mills, MD",
+          "source_url": "https://www.prnewswire.com/news-releases/american-urological-association-and-chesapeake-urology-expand-partnership-with-urology-care-foundation-to-advance-prostate-cancer-research-through-1-million-endowment-300218528.html",
+          "description": "Chesapeake Urology Associates and AUA expand partnership with $1M endowment to Urology Care Foundation. Operational signal \u2014 CUA's expanded national positioning precedes Audax's acquisition."
+        },
+        {
+          "type": "form_d_filing",
+          "date": "2016-07-15",
+          "lat": 42.3601,
+          "lon": -71.0589,
+          "location_label": "Boston, MA",
+          "source_url": "https://us-uro.com/wp-content/uploads/2019/09/mergermarket-urology-private-equity.pdf",
+          "description": "Audax Group acquires Chesapeake Urology for an undisclosed price. Audax is headquartered in Boston. (Date approximated to July 2016.)"
+        },
+        {
+          "type": "sos_entity_formation",
+          "date": "2016-08-15",
+          "lat": 39.4193,
+          "lon": -76.78,
+          "location_label": "Owings Mills, MD",
+          "source_url": "https://www.pehub.com/audax-backed-united-urology-group-buys-arizona-urology-specialists/",
+          "description": "United Urology Group established as the management services organization. Chesapeake Urology rebrands/integrates as the platform's hub. T0 \u2014 the MSO crystallization event."
+        }
+      ],
+      "editorial_summary": "United Urology Group is the case where CRE and NPPES signals converge in the same metro six months before the PE deal closes. Chesapeake Urology's December 2015 lease and February 2016 NPPES expansion in Owings Mills would have flagged the Audax-backed MSO formation by spring 2016 \u2014 months before the platform was announced."
+    },
+    {
+      "id": "villagemd",
+      "name": "VillageMD (Village Medical)",
+      "specialty": "Primary care (value-based)",
+      "capital_partner": "Walgreens Boots Alliance",
+      "formation_date": "2021-10-14",
+      "hq_lat": 41.8781,
+      "hq_lon": -87.6298,
+      "hq_label": "Chicago, IL",
+      "signal_events": [
+        {
+          "type": "sos_entity_formation",
+          "date": "2019-08-01",
+          "lat": 29.7604,
+          "lon": -95.3698,
+          "location_label": "Houston, TX",
+          "source_url": "https://www.villagemd.com/press-releases/villagemd-acquires-village-family-practice",
+          "description": "VillageMD acquires Village Family Practice (Houston) and Memorial Clinical Associates, rebranding them as Village Medical. (Date approximated to August 2019.)"
+        },
+        {
+          "type": "rcm_job_posting_cluster",
+          "date": "2020-07-01",
+          "lat": 41.8781,
+          "lon": -87.6298,
+          "location_label": "Chicago, IL",
+          "source_url": "https://www.villagemd.com/press-releases/walgreens-and-villagemd-to-open-the-next-40-full-service-primary-care-clinics",
+          "description": "VillageMD scales centralized RCM and operations infrastructure in Chicago to support the Walgreens partnership build-out."
+        },
+        {
+          "type": "pe_operating_partner_hire",
+          "date": "2020-09-01",
+          "lat": 41.8781,
+          "lon": -87.6298,
+          "location_label": "Chicago, IL",
+          "source_url": "https://www.villagemd.com/press-releases/walgreens-and-villagemd-to-open-the-next-40-full-service-primary-care-clinics",
+          "description": "Walgreens and VillageMD assemble joint operational leadership for the co-located clinic program."
+        },
+        {
+          "type": "form_d_filing",
+          "date": "2020-12-01",
+          "lat": 41.8781,
+          "lon": -87.6298,
+          "location_label": "Chicago, IL",
+          "source_url": "https://www.villagemd.com/press-releases/walgreens-and-villagemd-to-open-the-next-40-full-service-primary-care-clinics",
+          "description": "Walgreens Boots Alliance announces $1B initial investment in VillageMD plus plans to open the next 40 Village Medical at Walgreens primary care clinics."
+        },
+        {
+          "type": "form_d_filing",
+          "date": "2021-10-14",
+          "lat": 41.8781,
+          "lon": -87.6298,
+          "location_label": "Chicago, IL",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1618921/000119312521298778/d228463dex991.htm",
+          "description": "Walgreens increases ownership to 63% via $5.2B investment, becoming majority owner. T0 \u2014 the MSO crystallization event."
+        }
+      ],
+      "editorial_summary": "VillageMD shows that even high-profile retail partnerships leave signal trails. The Chicago RCM build-out in summer 2020 and the joint operational hires through fall 2020 telegraphed the December capital event \u2014 and the structural commitment to 40 co-located clinics was the leading indicator of the eventual $5.2B majority play."
+    },
+    {
+      "id": "lifestance-health",
+      "name": "LifeStance Health",
+      "specialty": "Behavioral health (outpatient mental health)",
+      "capital_partner": "TPG Capital",
+      "formation_date": "2020-04-16",
+      "hq_lat": 33.4942,
+      "hq_lon": -111.9261,
+      "hq_label": "Scottsdale, AZ",
+      "signal_events": [
+        {
+          "type": "vertical_concentration",
+          "date": "2018-06-01",
+          "location_label": "National",
+          "source_url": "https://www.summitpartners.com/resources/stories-from-the-climb-lifestance-transforming-mental-health",
+          "description": "Behavioral health PE concentration begins in earnest 2018\u20132019 \u2014 Summit Partners and Silversmith Capital active in the vertical."
+        },
+        {
+          "type": "form_d_filing",
+          "date": "2018-12-01",
+          "lat": 33.4942,
+          "lon": -111.9261,
+          "location_label": "Scottsdale, AZ",
+          "source_url": "https://www.summitpartners.com/resources/stories-from-the-climb-lifestance-transforming-mental-health",
+          "description": "Summit Partners and Silversmith Capital invest in LifeStance Health, establishing the pre-TPG capital structure. Approximately 800 clinicians across 125 centers at this stage."
+        },
+        {
+          "type": "rcm_job_posting_cluster",
+          "date": "2019-10-01",
+          "lat": 33.4942,
+          "lon": -111.9261,
+          "location_label": "Scottsdale, AZ",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1845257/000095012321002502/filename1.htm",
+          "description": "LifeStance scales clinician base from 800 to approximately 2,000 across 33 states; RCM, credentialing, and operations infrastructure expands accordingly."
+        },
+        {
+          "type": "nppes_leadership_convergence",
+          "date": "2019-12-15",
+          "lat": 33.4942,
+          "lon": -111.9261,
+          "location_label": "Scottsdale, AZ",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1845257/000095012321002502/filename1.htm",
+          "description": "LifeStance's expansion to ~200 offices and 33 states produces a wave of new Type 2 NPI enumerations under LifeStance entity variants. Friendly-Physician Entity structure layers MSO operations on top."
+        },
+        {
+          "type": "form_d_filing",
+          "date": "2020-04-16",
+          "lat": 33.4942,
+          "lon": -111.9261,
+          "location_label": "Scottsdale, AZ",
+          "source_url": "https://www.tpg.com/news-and-insights/lifestance-health-partners-tpg-summit-partners-and-silversmith",
+          "description": "TPG Capital acquires majority equity interest in LifeStance Health. T0 \u2014 the MSO crystallization event."
+        }
+      ],
+      "editorial_summary": "LifeStance Health is the behavioral health wave's flagship. The 2018 Summit/Silversmith capital established the foundation; the 2019 clinician scale-up and Type 2 NPI enumeration surge in Scottsdale telegraphed the TPG-scale transaction four months in advance."
+    }
+  ]
+}

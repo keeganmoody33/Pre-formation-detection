@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Figure 5: MSO Formation Funnel</title>
+<style>
+  body { margin: 0; background: #0a0e1a; font-family: 'Segoe UI', system-ui, sans-serif; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+  .figure-container { width: 900px; background: #111827; border-radius: 12px; padding: 32px; box-shadow: 0 20px 60px rgba(0,0,0,0.5); }
+  .figure-title { color: #f3f4f6; font-size: 18px; font-weight: 600; margin-bottom: 8px; }
+  .figure-subtitle { color: #9ca3af; font-size: 13px; margin-bottom: 24px; }
+  .funnel { display: flex; flex-direction: column; align-items: center; margin: 30px 0; }
+  .funnel-stage { display: flex; align-items: center; justify-content: space-between; padding: 16px 24px; margin: 6px 0; border-radius: 8px; color: white; font-size: 13px; font-weight: 600; position: relative; }
+  .stage-1 { width: 90%; background: linear-gradient(90deg, #3b82f6, #1d4ed8); }
+  .stage-2 { width: 75%; background: linear-gradient(90deg, #8b5cf6, #6d28d9); }
+  .stage-3 { width: 55%; background: linear-gradient(90deg, #06b6d4, #0891b2); }
+  .stage-4 { width: 35%; background: linear-gradient(90deg, #f59e0b, #d97706); }
+  .stage-5 { width: 18%; background: linear-gradient(90deg, #10b981, #059669); }
+  .stage-label { flex: 1; }
+  .stage-count { font-size: 16px; font-weight: 700; }
+  .stage-pct { font-size: 11px; opacity: 0.8; margin-left: 12px; }
+  .arrow-down { width: 0; height: 0; border-left: 12px solid transparent; border-right: 12px solid transparent; border-top: 12px solid #374151; margin: 4px 0; }
+  .legend { margin-top: 20px; padding: 16px; background: #1f2937; border-radius: 8px; }
+  .legend-title { color: #f3f4f6; font-size: 13px; font-weight: 600; margin-bottom: 10px; }
+  .legend-item { display: flex; align-items: center; margin: 6px 0; font-size: 12px; color: #d1d5db; }
+  .legend-color { width: 16px; height: 16px; border-radius: 4px; margin-right: 10px; }
+  .figure-caption { margin-top: 16px; padding-top: 16px; border-top: 1px solid #374151; color: #9ca3af; font-size: 12px; line-height: 1.6; }
+  .figure-caption strong { color: #d1d5db; }
+</style>
+</head>
+<body>
+<div class="figure-container">
+  <div class="figure-title">Figure 5: MSO Formation Funnel</div>
+  <div class="figure-subtitle">Progressive filtering of candidate practices through detection layers. Starting universe: all U.S. multi-location physician practices (estimated 12,000-15,000 entities).</div>
+  
+  <div class="funnel">
+    <div class="funnel-stage stage-1">
+      <span class="stage-label">Layer 1: All Multi-Location Practices</span>
+      <span class="stage-count">~14,000 <span class="stage-pct">(100%)</span></span>
+    </div>
+    <div class="arrow-down"></div>
+    <div class="funnel-stage stage-2">
+      <span class="stage-label">Layer 2: Signal Presence (1+ angles)</span>
+      <span class="stage-count">~2,800 <span class="stage-pct">(20%)</span></span>
+    </div>
+    <div class="arrow-down"></div>
+    <div class="funnel-stage stage-3">
+      <span class="stage-label">Layer 3: Signal Intersection (2+ angles)</span>
+      <span class="stage-count">~420 <span class="stage-pct">(3%)</span></span>
+    </div>
+    <div class="arrow-down"></div>
+    <div class="funnel-stage stage-4">
+      <span class="stage-label">Layer 4: ICP Match (founder-led, 3-10 practices)</span>
+      <span class="stage-count">~85 <span class="stage-pct">(0.6%)</span></span>
+    </div>
+    <div class="arrow-down"></div>
+    <div class="funnel-stage stage-5">
+      <span class="stage-label">Layer 5: Engagement-Ready (pain signals + timing)</span>
+      <span class="stage-count">~25 <span class="stage-pct">(0.18%)</span></span>
+    </div>
+  </div>
+  
+  <div class="legend">
+    <div class="legend-title">Funnel Stages</div>
+    <div class="legend-item"><div class="legend-color" style="background: #3b82f6;"></div>Layer 1 — Universe: All practices with 2+ locations (SOS + NPPES)</div>
+    <div class="legend-item"><div class="legend-color" style="background: #8b5cf6;"></div>Layer 2 — Signal presence: At least one detection angle fires</div>
+    <div class="legend-item"><div class="legend-color" style="background: #06b6d4;"></div>Layer 3 — Intersection: Two or more angles co-occur within 90 days</div>
+    <div class="legend-item"><div class="legend-color" style="background: #f59e0b;"></div>Layer 4 — ICP match: Founder-led, 3-10 practices, no PE backing</div>
+    <div class="legend-item"><div class="legend-color" style="background: #10b981;"></div>Layer 5 — Engagement-ready: Pain signals present + optimal timing window</div>
+  </div>
+  
+  <div class="figure-caption">
+    <strong>Figure 5.</strong> MSO formation funnel showing progressive filtering from the total addressable market (TAM) to engagement-ready targets. <strong>X-axis:</strong> Funnel stage (Layer 1-5). <strong>Y-axis:</strong> Candidate count (left) and cumulative percentage (right). <strong>Color coding:</strong> Blue = broad universe, Purple = signal presence, Cyan = intersection, Orange = ICP match, Green = engagement-ready. <strong>Critical caveat:</strong> These estimates are hypothetical, derived from expert judgment and limited validation data. The actual yields may vary significantly. See Section 4.3 for validation limitations.
+  </div>
+</div>
+</body>
+</html>

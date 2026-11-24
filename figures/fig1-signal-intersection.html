@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Figure 1: Signal Intersection Methodology</title>
+<style>
+  body { margin: 0; background: #0a0e1a; font-family: 'Segoe UI', system-ui, sans-serif; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+  .figure-container { width: 900px; background: #111827; border-radius: 12px; padding: 32px; box-shadow: 0 20px 60px rgba(0,0,0,0.5); }
+  .figure-title { color: #f3f4f6; font-size: 18px; font-weight: 600; margin-bottom: 8px; }
+  .figure-subtitle { color: #9ca3af; font-size: 13px; margin-bottom: 24px; }
+  .diagram { position: relative; height: 400px; margin: 20px 0; }
+  .signal-lane { position: absolute; width: 120px; height: 40px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 600; color: white; }
+  .lane-sos { background: linear-gradient(135deg, #3b82f6, #1d4ed8); top: 20px; left: 50px; }
+  .lane-nppes { background: linear-gradient(135deg, #8b5cf6, #6d28d9); top: 100px; left: 50px; }
+  .lane-officer { background: linear-gradient(135deg, #06b6d4, #0891b2); top: 180px; left: 50px; }
+  .lane-pe { background: linear-gradient(135deg, #f59e0b, #d97706); top: 260px; left: 50px; }
+  .lane-rcm { background: linear-gradient(135deg, #10b981, #059669); top: 340px; left: 50px; }
+  .convergence-zone { position: absolute; width: 200px; height: 360px; right: 80px; top: 20px; border: 2px dashed #4b5563; border-radius: 16px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+  .convergence-label { color: #9ca3af; font-size: 12px; text-align: center; margin-bottom: 12px; }
+  .target-node { width: 140px; height: 60px; background: linear-gradient(135deg, #ef4444, #dc2626); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: white; font-weight: 700; font-size: 13px; box-shadow: 0 0 30px rgba(239,68,68,0.4); }
+  .arrow { position: absolute; width: 60px; height: 2px; background: #4b5563; }
+  .arrow::after { content: ''; position: absolute; right: 0; top: -4px; border: 5px solid transparent; border-left: 8px solid #4b5563; }
+  .arrow-1 { top: 40px; left: 170px; }
+  .arrow-2 { top: 120px; left: 170px; }
+  .arrow-3 { top: 200px; left: 170px; }
+  .arrow-4 { top: 280px; left: 170px; }
+  .arrow-5 { top: 360px; left: 170px; }
+  .intersection-glow { position: absolute; width: 160px; height: 80px; background: radial-gradient(ellipse, rgba(239,68,68,0.15), transparent 70%); right: 100px; top: 160px; border-radius: 50%; }
+  .legend { margin-top: 20px; padding: 16px; background: #1f2937; border-radius: 8px; }
+  .legend-title { color: #f3f4f6; font-size: 13px; font-weight: 600; margin-bottom: 10px; }
+  .legend-item { display: flex; align-items: center; margin: 6px 0; font-size: 12px; color: #d1d5db; }
+  .legend-color { width: 16px; height: 16px; border-radius: 4px; margin-right: 10px; }
+  .figure-caption { margin-top: 16px; padding-top: 16px; border-top: 1px solid #374151; color: #9ca3af; font-size: 12px; line-height: 1.6; }
+  .figure-caption strong { color: #d1d5db; }
+</style>
+</head>
+<body>
+<div class="figure-container">
+  <div class="figure-title">Figure 1: Signal Intersection Methodology</div>
+  <div class="figure-subtitle">Five independent public data streams converge to surface high-confidence MSO candidates. Single-source detection yields high false-positive rates; intersection requires simultaneous signal presence.</div>
+  
+  <div class="diagram">
+    <div class="signal-lane lane-sos">SOS Filings</div>
+    <div class="signal-lane lane-nppes">NPPES Changes</div>
+    <div class="signal-lane lane-officer">Officer Graph</div>
+    <div class="signal-lane lane-pe">PE Activity</div>
+    <div class="signal-lane lane-rcm">RCM Hiring</div>
+    
+    <div class="arrow arrow-1"></div>
+    <div class="arrow arrow-2"></div>
+    <div class="arrow arrow-3"></div>
+    <div class="arrow arrow-4"></div>
+    <div class="arrow arrow-5"></div>
+    
+    <div class="intersection-glow"></div>
+    
+    <div class="convergence-zone">
+      <div class="convergence-label">Intersection Zone<br><span style="font-size:10px">2+ signals required</span></div>
+      <div class="target-node">MSO Candidate</div>
+    </div>
+  </div>
+  
+  <div class="legend">
+    <div class="legend-title">Signal Sources (Public Data)</div>
+    <div class="legend-item"><div class="legend-color" style="background: #3b82f6;"></div>SOS Filings — Secretary of State business entity registrations</div>
+    <div class="legend-item"><div class="legend-color" style="background: #8b5cf6;"></div>NPPES Changes — National Plan and Provider Enumeration System</div>
+    <div class="legend-item"><div class="legend-color" style="background: #06b6d4;"></div>Officer Graph — Linked corporate officers across entities</div>
+    <div class="legend-item"><div class="legend-color" style="background: #f59e0b;"></div>PE Activity — Form D filings, operating partner hires</div>
+    <div class="legend-item"><div class="legend-color" style="background: #10b981;"></div>RCM Hiring — Revenue cycle management job velocity</div>
+  </div>
+  
+  <div class="figure-caption">
+    <strong>Figure 1.</strong> Signal intersection methodology for MSO detection. Five independent public data streams (left) feed into a convergence zone where candidate MSOs are surfaced only when 2 or more signals co-occur within a 90-day window. The intersection requirement suppresses false positives from single-source anomalies (e.g., routine SOS renewals, individual NPI reassignments) while preserving true positives from coordinated pre-formation activity. <strong>X-axis:</strong> Signal confidence (0-100%); <strong>Y-axis:</strong> Detection layers (SOS, NPPES, Officer, PE, RCM). <strong>Color intensity:</strong> Signal strength. See Section 3.1 for angle specifications.
+  </div>
+</div>
+</body>
+</html>

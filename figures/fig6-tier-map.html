@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Figure 6: Three-Tier Sourcing Angle Map</title>
+<style>
+  body { margin: 0; background: #0a0e1a; font-family: 'Segoe UI', system-ui, sans-serif; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+  .figure-container { width: 900px; background: #111827; border-radius: 12px; padding: 32px; box-shadow: 0 20px 60px rgba(0,0,0,0.5); }
+  .figure-title { color: #f3f4f6; font-size: 18px; font-weight: 600; margin-bottom: 8px; }
+  .figure-subtitle { color: #9ca3af; font-size: 13px; margin-bottom: 24px; }
+  .tier-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; margin: 30px 0; }
+  .tier-card { background: #1f2937; border-radius: 12px; padding: 20px; border-top: 4px solid; }
+  .tier-1 { border-color: #ef4444; }
+  .tier-2 { border-color: #f59e0b; }
+  .tier-3 { border-color: #3b82f6; }
+  .tier-header { display: flex; align-items: center; margin-bottom: 12px; }
+  .tier-number { width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px; margin-right: 12px; color: white; }
+  .tier-1 .tier-number { background: #ef4444; }
+  .tier-2 .tier-number { background: #f59e0b; }
+  .tier-3 .tier-number { background: #3b82f6; }
+  .tier-name { color: #f3f4f6; font-size: 14px; font-weight: 600; }
+  .tier-desc { color: #9ca3af; font-size: 11px; margin-bottom: 12px; }
+  .tier-angles { margin-top: 12px; }
+  .angle-item { display: flex; align-items: flex-start; margin: 8px 0; font-size: 12px; color: #d1d5db; }
+  .angle-bullet { width: 6px; height: 6px; border-radius: 50%; margin-right: 10px; margin-top: 5px; flex-shrink: 0; }
+  .tier-1 .angle-bullet { background: #ef4444; }
+  .tier-2 .angle-bullet { background: #f59e0b; }
+  .tier-3 .angle-bullet { background: #3b82f6; }
+  .angle-confidence { font-size: 10px; padding: 2px 6px; border-radius: 4px; margin-left: 8px; font-weight: 600; }
+  .conf-high { background: rgba(16,185,129,0.2); color: #10b981; }
+  .conf-mid { background: rgba(245,158,11,0.2); color: #f59e0b; }
+  .conf-low { background: rgba(239,68,68,0.2); color: #ef4444; }
+  .legend { margin-top: 20px; padding: 16px; background: #1f2937; border-radius: 8px; }
+  .legend-title { color: #f3f4f6; font-size: 13px; font-weight: 600; margin-bottom: 10px; }
+  .legend-item { display: flex; align-items: center; margin: 6px 0; font-size: 12px; color: #d1d5db; }
+  .figure-caption { margin-top: 16px; padding-top: 16px; border-top: 1px solid #374151; color: #9ca3af; font-size: 12px; line-height: 1.6; }
+  .figure-caption strong { color: #d1d5db; }
+</style>
+</head>
+<body>
+<div class="figure-container">
+  <div class="figure-title">Figure 6: Three-Tier Sourcing Angle Map</div>
+  <div class="figure-subtitle">Detection angles organized by implementation readiness and signal confidence. Tier 1 angles are deployable today; Tier 2 require tooling; Tier 3 are experimental.</div>
+  
+  <div class="tier-grid">
+    <div class="tier-card tier-1">
+      <div class="tier-header">
+        <div class="tier-number">1</div>
+        <div>
+          <div class="tier-name">Deployable Now</div>
+          <div class="tier-desc">Public data, no subscriptions, automatable</div>
+        </div>
+      </div>
+      <div class="tier-angles">
+        <div class="angle-item">
+          <div class="angle-bullet"></div>
+          <div>SOS × NPPES × Officer Graph<span class="angle-confidence conf-high">HIGH</span></div>
+        </div>
+        <div class="angle-item">
+          <div class="angle-bullet"></div>
+          <div>PE Deal Flow × RCM Hiring × SOS<span class="angle-confidence conf-high">HIGH</span></div>
+        </div>
+        <div class="angle-item">
+          <div class="angle-bullet"></div>
+          <div>Form D × Operating Partner Hires<span class="angle-confidence conf-mid">MED</span></div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="tier-card tier-2">
+      <div class="tier-header">
+        <div class="tier-number">2</div>
+        <div>
+          <div class="tier-name">Tooling Required</div>
+          <div class="tier-desc">Needs scraping infrastructure or API access</div>
+        </div>
+      </div>
+      <div class="tier-angles">
+        <div class="angle-item">
+          <div class="angle-bullet"></div>
+          <div>NPPES TIN Consolidation Proxy<span class="angle-confidence conf-mid">MED</span></div>
+        </div>
+        <div class="angle-item">
+          <div class="angle-bullet"></div>
+          <div>CRE Lease Aggregation<span class="angle-confidence conf-low">LOW</span></div>
+        </div>
+        <div class="angle-item">
+          <div class="angle-bullet"></div>
+          <div>Specialty Society × GPO × Payer<span class="angle-confidence conf-low">LOW</span></div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="tier-card tier-3">
+      <div class="tier-header">
+        <div class="tier-number">3</div>
+        <div>
+          <div class="tier-name">Experimental</div>
+          <div class="tier-desc">Novel angles, unvalidated, high risk/reward</div>
+        </div>
+      </div>
+      <div class="tier-angles">
+        <div class="angle-item">
+          <div class="angle-bullet"></div>
+          <div>Domain Registration Clusters<span class="angle-confidence conf-low">LOW</span></div>
+        </div>
+        <div class="angle-item">
+          <div class="angle-bullet"></div>
+          <div>HHS Breach × NPPES Correlation<span class="angle-confidence conf-low">LOW</span></div>
+        </div>
+        <div class="angle-item">
+          <div class="angle-bullet"></div>
+          <div>ACO REACH New Entrant Tracking<span class="angle-confidence conf-low">LOW</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="legend">
+    <div class="legend-title">Confidence Levels</div>
+    <div class="legend-item"><span class="angle-confidence conf-high" style="margin-right:8px;">HIGH</span> Validated in corpus, reproducible</div>
+    <div class="legend-item"><span class="angle-confidence conf-mid" style="margin-right:8px;">MED</span> Partial validation, needs testing</div>
+    <div class="legend-item"><span class="angle-confidence conf-low" style="margin-right:8px;">LOW</span> Hypothesis only, no validation</div>
+  </div>
+  
+  <div class="figure-caption">
+    <strong>Figure 6.</strong> Three-tier sourcing angle map organizing detection methods by implementation readiness and signal confidence. <strong>X-axis:</strong> Tier (1-3). <strong>Y-axis:</strong> Detection angles within each tier. <strong>Color coding:</strong> Red = deployable now, Orange = tooling required, Blue = experimental. <strong>Confidence tags:</strong> Green = validated, Yellow = partial, Red = hypothesis. Tier 1 angles should be operationalized first; Tier 2 angles require 2-4 weeks of tooling investment; Tier 3 angles are 6-month pilots. See Section 3.2 for detailed angle specifications and Section 4.3 for validation status.
+  </div>
+</div>
+</body>
+</html>
